@@ -18,7 +18,7 @@ Isi: 16 kelompok umur (0-4 sampai 75+), jumlah laki-laki, perempuan, dan total. 
 HTML, CSS, JavaScript, Chart.js (CDN). Responsif untuk desktop dan smartphone.
 
 ## Deployment
-- Repository: _isi link GitHub_
+- Repository: _https://github.com/seaaralee/visualisasi-data-bps_
 - Dashboard: _isi link Vercel_
 
 ## Screenshot
