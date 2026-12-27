@@ -1,0 +1,47 @@
+:root{
+  --bg:#eaf0f1; --surface:#fbfdfd; --ink:#16282c; --muted:#53666b; --line:#d3dde0;
+  --muda:#d9942b; --prod:#1d6b6a; --tua:#6b5b95;
+  --laki:#1f5f8b; --perempuan:#c8553d;
+  --radius:12px;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 1rem/1.5 "Figtree",system-ui,sans-serif;font-variant-numeric:tabular-nums}
+::selection{background:var(--prod);color:#fff}
+:focus-visible{outline:2px solid var(--prod);outline-offset:2px}
+.wrap{max-width:1120px;margin:0 auto;padding-inline:20px}
+
+.top{padding:36px 0 28px;border-bottom:1px solid var(--line)}
+h1{margin:0;font-size:1.9rem;line-height:1.15;font-weight:700;letter-spacing:-.02em;max-width:24ch;text-wrap:balance}
+.sub{margin:10px 0 0;color:var(--muted);max-width:60ch}
+.stats{display:flex;flex-wrap:wrap;gap:12px 40px;margin:28px 0 0}
+.stats div{min-width:0}
+.stats dt{font-size:.8rem;font-weight:600;color:var(--muted)}
+.stats dd{margin:2px 0 0;font-size:.85rem;color:var(--muted)}
+.stats dd span{font-size:2rem;font-weight:700;color:var(--ink);letter-spacing:-.02em;line-height:1.1}
+.stats small{font-size:.8rem}
+
+.grid{display:grid;grid-template-columns:3fr 2fr;gap:20px;padding-block:24px}
+.panel{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:20px;min-width:0}
+.span2{grid-column:1/-1}
+.panel-head{display:flex;justify-content:space-between;align-items:baseline;gap:12px;flex-wrap:wrap}
+h2{margin:0;font-size:1.1rem;font-weight:600;line-height:1.3;text-wrap:balance}
+.insight{margin:6px 0 16px;color:var(--muted);font-size:.9rem;max-width:68ch}
+.insight b{color:var(--ink);font-weight:600}
+.box{position:relative;height:340px}
+.span2 .box{height:320px}
+.legend{display:flex;gap:14px;list-style:none;margin:0;padding:0;font-size:.85rem;color:var(--muted)}
+.legend li{display:flex;align-items:center;gap:6px}
+.legend i{width:10px;height:10px;border-radius:3px;display:inline-block}
+
+.foot{padding-block:8px 36px;color:var(--muted);font-size:.8rem}
+.foot p{margin:0;max-width:80ch}
+
+@media(max-width:820px){
+  .grid{grid-template-columns:1fr;gap:16px;padding-block:16px}
+  .span2{grid-column:auto}
+  h1{font-size:1.5rem}
+  .stats{gap:16px 28px}
+  .box,.span2 .box{height:290px}
+  .panel{padding:16px}
+}

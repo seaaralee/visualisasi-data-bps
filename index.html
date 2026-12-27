@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dashboard Penduduk Indonesia menurut Kelompok Umur dan Jenis Kelamin</title>
+<meta name="description" content="Struktur penduduk Indonesia 2026 menurut kelompok umur dan jenis kelamin, data proyeksi BPS.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <h1>Penduduk Indonesia menurut Kelompok Umur dan Jenis Kelamin</h1>
+    <p class="sub">Struktur penduduk tahun 2026, proyeksi BPS berbasis Sensus Penduduk 2020.</p>
+    <dl class="stats">
+      <div><dt>Total penduduk</dt><dd><span id="kpi1">–</span> <small>juta jiwa</small></dd></div>
+      <div><dt>Rasio jenis kelamin</dt><dd><span id="kpi2">–</span> <small>laki-laki per 100 perempuan</small></dd></div>
+      <div><dt>Rasio ketergantungan</dt><dd><span id="kpi3">–</span> <small>per 100 usia produktif</small></dd></div>
+    </dl>
+  </div>
+</header>
+
+<main class="wrap grid">
+  <section class="panel span2" aria-labelledby="t1">
+    <div class="panel-head">
+      <h2 id="t1">Jumlah penduduk per kelompok umur</h2>
+      <ul class="legend" aria-label="Keterangan warna">
+        <li><i style="background:var(--muda)"></i>0–14</li>
+        <li><i style="background:var(--prod)"></i>15–64</li>
+        <li><i style="background:var(--tua)"></i>65+</li>
+      </ul>
+    </div>
+    <p class="insight" id="i1"></p>
+    <div class="box"><canvas id="bar" role="img" aria-label="Diagram batang jumlah penduduk per kelompok umur"></canvas></div>
+  </section>
+
+  <section class="panel" aria-labelledby="t2">
+    <div class="panel-head"><h2 id="t2">Laki-laki dan perempuan di tiap kelompok umur</h2></div>
+    <p class="insight" id="i2"></p>
+    <div class="box"><canvas id="line" role="img" aria-label="Diagram garis penduduk laki-laki dan perempuan per kelompok umur"></canvas></div>
+  </section>
+
+  <section class="panel" aria-labelledby="t3">
+    <div class="panel-head"><h2 id="t3">Komposisi menurut usia produktif</h2></div>
+    <p class="insight" id="i3"></p>
+    <div class="box"><canvas id="pie" role="img" aria-label="Diagram lingkaran komposisi usia 0–14, 15–64, dan 65 ke atas"></canvas></div>
+  </section>
+</main>
+
+<footer class="wrap foot">
+  <p>Sumber: Badan Pusat Statistik, Proyeksi Penduduk Indonesia 2020–2050 hasil SP2020 (pertengahan tahun/Juni). Diperbarui 6 Februari 2026. Satuan data: ribu jiwa.</p>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4"></script>
+<script src="data.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
