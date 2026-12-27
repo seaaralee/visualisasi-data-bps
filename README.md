@@ -19,7 +19,10 @@ HTML, CSS, JavaScript, Chart.js (CDN). Responsif untuk desktop dan smartphone.
 
 ## Deployment
 - Repository: _https://github.com/seaaralee/visualisasi-data-bps_
-- Dashboard: _isi link Vercel_
+- Dashboard: _https://visualisasi-data-gamma.vercel.app/_
 
 ## Screenshot
-_tambahkan screenshot desktop dan smartphone_
+<img width="1205" height="1222" alt="image" src="https://github.com/user-attachments/assets/cf258d20-4690-49bc-bb4f-7bd482d28108" />
+<img width="500" height="968" alt="image" src="https://github.com/user-attachments/assets/7571cf58-a095-4887-bf5f-7f57b8359c34" />
+
+
